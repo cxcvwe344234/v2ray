@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>V2Ray Site Router</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header: Current Site + Mode Badge -->
+    <header class="header">
+      <div class="site-info">
+        <span id="currentDomain" class="domain-text">Loading...</span>
+        <span id="modeBadge" class="mode-badge">--</span>
+      </div>
+      <button id="settingsBtn" class="icon-btn" title="Settings">⚙️</button>
+    </header>
+
+    <!-- Status Message (e.g., proxy unreachable) -->
+    <div id="statusMessage" class="status-message hidden"></div>
+
+    <!-- Action Buttons -->
+    <div class="actions">
+      <button id="btnV2Ray" class="action-btn v2ray-mode">
+        <span class="btn-icon">🔵</span>
+        <span>Route via V2Ray</span>
+      </button>
+      <button id="btnDirect" class="action-btn direct-mode">
+        <span class="btn-icon">🟢</span>
+        <span>Use Direct</span>
+      </button>
+    </div>
+
+    <!-- Proxy Info Summary -->
+    <div class="proxy-info">
+      <small>Current proxy: <span id="proxySummary">Loading...</span></small>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
